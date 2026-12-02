@@ -195,7 +195,7 @@
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "d80c253ed1c161f1ce8ad650ad2a5f004c409e90caf7d814849d37def0c1ffff"
+      "sha256": "861a11f604d1ec91f76af09fc4c6732103c8dfcb028171020e8bfc27a8c988d3"
     },
     {
       "path": "scripts/fetch_knowledge_sources.py",

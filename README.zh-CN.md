@@ -73,7 +73,7 @@ uv run --locked geo-insight init --project geo-case --data-dir data/local
 uv run --locked geo-insight serve --project geo-case --data-dir data/local --port 8768
 ```
 
-打开 **http://127.0.0.1:8768/?demo=1**。演示不调用豆包、模型或搜索服务，不需要原有数据库和账号。打开根路径进入空白真实工作台。无需单独启动前端；无认证模式只绑定回环地址。
+打开 [本机合成演示](http://127.0.0.1:8768/?demo=1)。演示不调用豆包、模型或搜索服务，不需要原有数据库和账号。打开根路径进入空白真实工作台。无需单独启动前端；无认证模式只绑定回环地址。
 
 ## 真实运行配置
 
