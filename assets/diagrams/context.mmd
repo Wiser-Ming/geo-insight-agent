@@ -1,0 +1,24 @@
+flowchart TB
+    USER["Marketing & research team<br/>Define goals · inspect evidence · refine outputs"]
+    GEO["GEO INSIGHT AGENT<br/>Observe → research → plan → create → retest"]
+    AI["Consumer AI platform<br/>Authorized browser sessions"]
+    WEB["Public business websites<br/>Identity · services · page content"]
+    LLM["Model provider<br/>Interpretation · diagnosis · writing · review"]
+    KB["GEO knowledge collection<br/>Guides · papers · original passages"]
+    OUTPUT["Business deliverables<br/>Action plan · article · website changes · retest plan"]
+    USER -->|Goals & review decisions| GEO
+    GEO -->|Questions| AI
+    AI -->|Answers & visible references| GEO
+    WEB -->|Captured source evidence| GEO
+    GEO <-->|Scoped requests & structured responses| LLM
+    KB -->|Methods with source locations| GEO
+    GEO --> OUTPUT
+    OUTPUT -->|Review & implement| USER
+    classDef person fill:#173554,color:#fff,stroke:#173554,stroke-width:2px
+    classDef system fill:#0f766e,color:#fff,stroke:#0f766e,stroke-width:2px
+    classDef external fill:#f1f5f9,color:#1e293b,stroke:#94a3b8,stroke-width:1.5px
+    classDef result fill:#e6f5ef,color:#145345,stroke:#54a78c,stroke-width:1.5px
+    class USER person
+    class GEO system
+    class AI,WEB,LLM,KB external
+    class OUTPUT result

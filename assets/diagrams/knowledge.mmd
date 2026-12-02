@@ -1,0 +1,34 @@
+flowchart TB
+    subgraph PREP["LOCAL KNOWLEDGE PREPARATION"]
+      DOCS["Authorized source documents<br/>Guides · papers · professional materials"]
+      CHUNKS["Parse & chunk<br/>Source ID · location · original text"]
+      VECTOR[("Vector index<br/>Local sentence embeddings")]
+      TEXT[("Keyword / full-text index<br/>Lexical matching")]
+      CARDS[("Structured method cards<br/>Optional extraction pipeline")]
+      DOCS --> CHUNKS
+      CHUNKS --> VECTOR & TEXT
+      CHUNKS -.->|Separately configured extraction| CARDS
+    end
+    subgraph RUNTIME["DIAGNOSIS-DRIVEN RETRIEVAL"]
+      QUERY["Business diagnosis<br/>Task-specific knowledge query"]
+      HYBRID["Hybrid retrieval<br/>Vector + lexical · RRF fusion"]
+      READ["Original passage lookup<br/>Verify quotation & source version"]
+      CHECK["Applicability review<br/>Engine · industry · conditions · limitations"]
+      METHODS["Accepted method evidence<br/>Source references & usable guidance"]
+      QUERY --> HYBRID --> READ --> CHECK --> METHODS
+    end
+    VECTOR & TEXT --> HYBRID
+    CARDS --> HYBRID
+    CHUNKS --> READ
+    FACTS["Business evidence<br/>Observed answers · metrics · captured pages"]
+    STRATEGY["Grounded strategy<br/>Business facts + professional methods"]
+    FACTS --> STRATEGY
+    METHODS --> STRATEGY
+    classDef source fill:#eef5fa,color:#18344e,stroke:#87a6c1
+    classDef store fill:#fff7e8,color:#67461b,stroke:#c6a16b
+    classDef process fill:#e8f6f2,color:#145345,stroke:#57a58f
+    classDef primary fill:#173554,color:#fff,stroke:#173554
+    class DOCS,CHUNKS,FACTS source
+    class VECTOR,TEXT,CARDS store
+    class QUERY,HYBRID,READ,CHECK,METHODS process
+    class STRATEGY primary

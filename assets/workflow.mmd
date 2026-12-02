@@ -1,5 +1,33 @@
-flowchart LR
-  Query --> Observation --> Analytics --> Target --> Research --> Knowledge --> Strategy --> Review --> Deliverables
-  Review -->|bounded feedback| Knowledge
-  Observation -. business evidence .-> Deliverables
-  Knowledge -. method evidence .-> Deliverables
+flowchart TB
+    START(["Research goal"])
+    PLAN["1 · Freeze question plan<br/>Intent groups · rounds · platform · budget"]
+    COLLECT["2 · Collect independent answers<br/>Capture answer text & visible references"]
+    HUMAN{"Human verification<br/>required?"}
+    PAUSE["Pause sampling<br/>User completes challenge in browser"]
+    CONFIRM["User enters 已验证<br/>Recheck challenge & session"]
+    ANALYZE["3 · Analyze & investigate<br/>Metrics · identity · sources · target opportunity"]
+    DIAGNOSE["4 · Diagnose business gaps<br/>Evidence-bound findings"]
+    RETRIEVE["5 · Retrieve GEO methods<br/>Read original passages & applicability"]
+    GENERATE["6 · Generate strategy<br/>Actions · channels · acceptance criteria"]
+    REVIEW{"7 · Review<br/>Evidence · scope · usefulness"}
+    REPAIR["Revise failed items only<br/>Within retry & budget limits"]
+    DELIVER["8 · Create deliverables<br/>Article · website changes · channel plan"]
+    SAVE["9 · Save report & retest plan<br/>Versioned artifacts · traceable references"]
+    PARTIAL["Preserve valid results<br/>Record missing inputs or stop reason"]
+    START --> PLAN --> COLLECT --> HUMAN
+    HUMAN -->|Yes| PAUSE --> CONFIRM --> COLLECT
+    HUMAN -->|No| ANALYZE --> DIAGNOSE --> RETRIEVE --> GENERATE --> REVIEW
+    REVIEW -->|Approved| DELIVER --> SAVE
+    REVIEW -->|Needs more methods| RETRIEVE
+    REVIEW -->|Needs revision| REPAIR --> GENERATE
+    REVIEW -->|Limit reached / evidence insufficient| PARTIAL --> SAVE
+    classDef primary fill:#173554,color:#fff,stroke:#173554
+    classDef process fill:#eef5fa,color:#18344e,stroke:#87a6c1
+    classDef knowledge fill:#e8f6f2,color:#145345,stroke:#57a58f
+    classDef decision fill:#fff7e8,color:#67461b,stroke:#c6a16b
+    classDef output fill:#0f766e,color:#fff,stroke:#0f766e
+    class START primary
+    class PLAN,COLLECT,ANALYZE,DIAGNOSE,GENERATE,REPAIR process
+    class RETRIEVE knowledge
+    class HUMAN,REVIEW,PAUSE,CONFIRM,PARTIAL decision
+    class DELIVER,SAVE output

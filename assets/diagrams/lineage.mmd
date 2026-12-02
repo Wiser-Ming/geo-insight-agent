@@ -1,0 +1,32 @@
+erDiagram
+    PROJECT ||--o{ RUN : scopes
+    RUN ||--|{ QUESTION_SLOT : freezes
+    QUESTION_SLOT ||--o| OBSERVATION : captures
+    OBSERVATION }o--o{ METRIC_SNAPSHOT : contributes_to
+    OBSERVATION }o--o{ DIAGNOSIS : supports
+    PUBLIC_SOURCE }o--o{ DIAGNOSIS : supports
+    METRIC_SNAPSHOT }o--o{ DIAGNOSIS : supports
+    DIAGNOSIS }o--o{ STRATEGY : motivates
+    KNOWLEDGE_PASSAGE }o--o{ STRATEGY : grounds_method
+    STRATEGY }o--o{ ARTIFACT_REVISION : guides
+    RUN ||--o{ REPORT_REVISION : versions
+    ARTIFACT_REVISION }o--o{ REPORT_REVISION : included_in
+    REPORT_REVISION ||--o{ RETEST_PLAN : defines
+    OBSERVATION {
+      string prompt "Exact submitted question"
+      string answer "Captured answer"
+      string raw_digest "Raw evidence hash"
+    }
+    METRIC_SNAPSHOT {
+      string population "Frozen members"
+      string coverage "Review and unknown status"
+    }
+    KNOWLEDGE_PASSAGE {
+      string source_id "Document identity"
+      string chunk_id "Original passage location"
+      string version "Knowledge version"
+    }
+    ARTIFACT_REVISION {
+      string reference "Project + kind + ID + revision"
+      string review_state "Current review decision"
+    }

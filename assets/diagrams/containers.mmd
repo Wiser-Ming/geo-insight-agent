@@ -1,0 +1,45 @@
+flowchart TB
+    UI["Browser workspace<br/>Native HTML / JavaScript"]
+    MCP["External MCP client<br/>Project-scoped read-only tools"]
+    subgraph MAIN["AGENT APPLICATION · Python 3.12"]
+      API["FastAPI<br/>HTTP actions · persisted SSE events"]
+      READ["MCP server<br/>Evidence & knowledge access"]
+      GRAPH["LangGraph supervisor<br/>Collection → statistics → research → delivery"]
+      COLLECT["Collection service<br/>Playwright · human verification"]
+      RESEARCH["Research & analytics<br/>Source checks · metrics · target selection"]
+      DELIVER["Strategy & delivery graphs<br/>Diagnosis · methods · review · artifacts"]
+      MODEL["Model adapter<br/>Structured outputs · run budget"]
+      BRIDGE["Knowledge bridge<br/>Read-only JSON-lines worker"]
+    end
+    subgraph LOCAL["LOCAL PERSISTENCE"]
+      DB[("SQLite<br/>Runs · events · metrics · revisions · lineage")]
+      BLOBS[("Evidence files<br/>Captures · source digests · exports")]
+    end
+    subgraph KNOWLEDGE["INDEPENDENT KNOWLEDGE ENVIRONMENT"]
+      KBS["Knowledge service<br/>Local embeddings · FTS · RRF"]
+      INDEX[("LanceDB & catalogs<br/>Source chunks · method cards")]
+    end
+    EXT["External services<br/>Consumer AI · public web · model API"]
+    UI <-->|HTTP / SSE| API
+    MCP -->|MCP| READ
+    API --> GRAPH
+    GRAPH --> COLLECT & RESEARCH & DELIVER
+    DELIVER --> MODEL & BRIDGE
+    RESEARCH --> MODEL
+    READ --> DB & BRIDGE
+    API --> DB
+    COLLECT & RESEARCH --> BLOBS
+    GRAPH --> DB
+    BRIDGE <-->|JSON-lines / local process| KBS
+    KBS --> INDEX
+    COLLECT & RESEARCH & MODEL --> EXT
+    classDef primary fill:#173554,color:#fff,stroke:#173554
+    classDef service fill:#eef5fa,color:#18344e,stroke:#87a6c1
+    classDef knowledge fill:#e8f6f2,color:#145345,stroke:#57a58f
+    classDef store fill:#fff7e8,color:#67461b,stroke:#c6a16b
+    classDef external fill:#f1f5f9,color:#334155,stroke:#94a3b8
+    class UI,GRAPH primary
+    class API,READ,COLLECT,RESEARCH,DELIVER,MODEL,MCP service
+    class BRIDGE,KBS knowledge
+    class DB,BLOBS,INDEX store
+    class EXT external

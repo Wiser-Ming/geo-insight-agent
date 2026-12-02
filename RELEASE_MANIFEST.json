@@ -14,12 +14,76 @@
       "sha256": "a6c78e6633f0727b88f44c20d32a0ffb360d5134c36aa0a69e6c34404bafb1f2"
     },
     {
+      "path": "LICENSE",
+      "sha256": "4eb453f2c1046e0fa8a7afa420099085184f3819a391187891c2887894335e00"
+    },
+    {
+      "path": "README.md",
+      "sha256": "8e342e6be6c921e5e8a3ec235c5e08903459578cc3f8e51be513a1d0bcb1d200"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "5ca05dac0e2eeb1e5541ef85d5d82ca93c52e7eb65cf02766bc763d69ca4b7a7"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "f2b18e8ada2f611727cca61a1aaca6c5995df881b5f01d868faaf710ed6cc98f"
+    },
+    {
       "path": "assets/architecture.svg",
-      "sha256": "7824563f34e2e8a576a41d7bef8c2e2237340799ef332b1d796eb17842af2fc3"
+      "sha256": "90563697d2d753a851a7bb21e9d17835f98038e8f8df0a2ceafa69f46327a90a"
     },
     {
       "path": "assets/demo.gif",
       "sha256": "a4c12cd49fda5a4aef3b706c9b4cfad6fe0582c7bae49a57760086a7a23d3af6"
+    },
+    {
+      "path": "assets/diagrams/containers.mmd",
+      "sha256": "e0973e918dd3cd0468bad3a8dac994a9e875791d6fad258042aa925fffc6b6ca"
+    },
+    {
+      "path": "assets/diagrams/containers.svg",
+      "sha256": "90563697d2d753a851a7bb21e9d17835f98038e8f8df0a2ceafa69f46327a90a"
+    },
+    {
+      "path": "assets/diagrams/context.mmd",
+      "sha256": "d131be7f1c8d8fc1dde626a50dfdb06aea0f8f37ee9d1491e94184e24865422a"
+    },
+    {
+      "path": "assets/diagrams/context.svg",
+      "sha256": "a01de5f3ab11951b7778c312b79da3396000169dc108dfdf7c94cda56b7e2cc1"
+    },
+    {
+      "path": "assets/diagrams/knowledge.mmd",
+      "sha256": "19529a92ba7125374f5ae6d113a07022235b7c162ee97c3a6d68fed40b3d6093"
+    },
+    {
+      "path": "assets/diagrams/knowledge.svg",
+      "sha256": "3666e996a81493ccd108794c0f5316353b0f32cbfafa797c24170dfb86edd838"
+    },
+    {
+      "path": "assets/diagrams/lineage.mmd",
+      "sha256": "2825dfade3e79d79bc07cad73cea42e2e909e07b41d5d342741a611459ebbdd5"
+    },
+    {
+      "path": "assets/diagrams/lineage.svg",
+      "sha256": "c66f4487906b337e445b7060f2da4288c05d4feb13ac029360c98ede2ab14af0"
+    },
+    {
+      "path": "assets/diagrams/sequence.mmd",
+      "sha256": "a0d2960fd574d9dabd09a53ace569def91276dafb21a7adbcb9409140d2663c4"
+    },
+    {
+      "path": "assets/diagrams/sequence.svg",
+      "sha256": "594ef76781203495c1dbb781c881e6937927b30e5696b8c917caf66f37c60f30"
+    },
+    {
+      "path": "assets/diagrams/workflow.mmd",
+      "sha256": "055b47e68b4a694447c0f91437b7a2e43ce6e89b7ec86b84cc5b2480fe4dea58"
+    },
+    {
+      "path": "assets/diagrams/workflow.svg",
+      "sha256": "77e73787936b1b7a72074defc9725d66bca015826e0bce0ab41b9b468af8792c"
     },
     {
       "path": "assets/screenshots/article.png",
@@ -55,7 +119,7 @@
     },
     {
       "path": "assets/workflow.mmd",
-      "sha256": "d46755894a8227cd6abae5cbc45c6696b2792a41d7f19e0b48462aebe41a47b0"
+      "sha256": "055b47e68b4a694447c0f91437b7a2e43ce6e89b7ec86b84cc5b2480fe4dea58"
     },
     {
       "path": "configs/case/geo-sampling-v1.json",
@@ -63,15 +127,15 @@
     },
     {
       "path": "docs/agent-workflow.md",
-      "sha256": "3bc26089bb815ab1d70030dc26a6861b690a0f445613322ac0af5799e4929960"
+      "sha256": "f55f3df85455f26cd086ff0d5fb9b6d2ac1174fcb9d7aec85ed3f3316499968d"
     },
     {
       "path": "docs/architecture.md",
-      "sha256": "f6b4277c1c8e6185be12a050143dacf72bce230c247fa1d49188ab58090780b8"
+      "sha256": "9589eb7167e1764a328916c9d3088e85baf9344dd9c251fdc9b4ddeb9267087b"
     },
     {
       "path": "docs/configuration.md",
-      "sha256": "01599b3ece4e47739b68bb9446878a4119433bd729f12384b892c8f270504703"
+      "sha256": "fbba2acb8dc0cbe7ba70c03b7b00180fff3956fa1e6830902c25845c2853036e"
     },
     {
       "path": "docs/dependency-licenses.json",
@@ -79,19 +143,19 @@
     },
     {
       "path": "docs/evaluation.md",
-      "sha256": "28eef9ecbadd57c5d2987da33abf0573974d9404eae20cecc6043465d242044f"
+      "sha256": "17adde215f1995c590436f437a449bbefe92f6722be4c54be43b250ebcdc0d9e"
     },
     {
       "path": "docs/evidence-lineage.md",
-      "sha256": "167f591071d32e284e67574866d021e7e8c1e30f584769b6f3bb1d5210d4e8c0"
+      "sha256": "4a6ad3826cd9d1535a400c16e9331c11724143aafbbcbc73c4b6a33e750739d5"
     },
     {
       "path": "docs/knowledge-base.md",
-      "sha256": "8742b064aefe1f45cbfb6e62863e73bcecbb3a3219e6489fd7b5ff931ccdc3b5"
+      "sha256": "14fa8864d947a58253dd875adfbdb1c34d19faf92f9b64eaf3a1d993bd7e31f5"
     },
     {
       "path": "docs/ui-design.md",
-      "sha256": "f49ddf617bf3cf6d2e284822df414d852f2517347f14c3f0710578fdb743b98c"
+      "sha256": "a01cfbebbc2ce7a34c58e7e30e80c31a41ce1d65e3dd0089326d8b8ed2c439d5"
     },
     {
       "path": "examples/reconcile_collection_references.py",
@@ -182,20 +246,8 @@
       "sha256": "47ac7b7f933941d2bffa21cb2422e7729fa8a80644954cc6f6b5b178c9095df4"
     },
     {
-      "path": "LICENSE",
-      "sha256": "4eb453f2c1046e0fa8a7afa420099085184f3819a391187891c2887894335e00"
-    },
-    {
       "path": "pyproject.toml",
       "sha256": "8f8aab8c0de38d839ae74ee36f339cb284c836891eee386b8663d9fd88e2734b"
-    },
-    {
-      "path": "README.md",
-      "sha256": "306b5fb9c9d165d6e5a9aa04b19d1526d479a72fbb0a511c92bcb4c28d9a0361"
-    },
-    {
-      "path": "README.zh-CN.md",
-      "sha256": "861a11f604d1ec91f76af09fc4c6732103c8dfcb028171020e8bfc27a8c988d3"
     },
     {
       "path": "scripts/fetch_knowledge_sources.py",
@@ -204,6 +256,10 @@
     {
       "path": "scripts/verify_release.py",
       "sha256": "02d4794b822d12fe691bca75d29ba0ef0ad02c0d9a4c30cf4d08a81f9c17758f"
+    },
+    {
+      "path": "skills/geo-strategy/SKILL.md",
+      "sha256": "9ed294dbc280b6b187cd5a6ec952b65a9a93e37b566703593541363ce42fa7e9"
     },
     {
       "path": "skills/geo-strategy/examples/grounded-example.md",
@@ -252,10 +308,6 @@
     {
       "path": "skills/geo-strategy/references/website-audit.md",
       "sha256": "25b50174678375d12d977addecc619dd5aa90cf9f6b49907dc54d5c24f56c467"
-    },
-    {
-      "path": "skills/geo-strategy/SKILL.md",
-      "sha256": "9ed294dbc280b6b187cd5a6ec952b65a9a93e37b566703593541363ce42fa7e9"
     },
     {
       "path": "skills/geo-strategy/templates/business-diagnosis.json",
@@ -1066,6 +1118,18 @@
       "sha256": "e5c6df32efcea8d98cc83446622d90712dace6e9d482571f182ab9e05f3e5d59"
     },
     {
+      "path": "third_party/doubao-playwright-skill/LICENSE",
+      "sha256": "4eb453f2c1046e0fa8a7afa420099085184f3819a391187891c2887894335e00"
+    },
+    {
+      "path": "third_party/doubao-playwright-skill/README.md",
+      "sha256": "b96029109773067e597bd168909630f7ed9431933ecc51bd135fc44fb0c95a62"
+    },
+    {
+      "path": "third_party/doubao-playwright-skill/UPSTREAM.md",
+      "sha256": "0cb23528102ab447fef361f9549e4e1cde48a43fde20aa37b904c37ac404aac7"
+    },
+    {
       "path": "third_party/doubao-playwright-skill/cookies.example.json",
       "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
@@ -1102,16 +1166,8 @@
       "sha256": "7eace0d87581cc9de8cf3943a1d3a49dcb72f387209fc4c0575debe938fb7773"
     },
     {
-      "path": "third_party/doubao-playwright-skill/LICENSE",
-      "sha256": "4eb453f2c1046e0fa8a7afa420099085184f3819a391187891c2887894335e00"
-    },
-    {
       "path": "third_party/doubao-playwright-skill/quick_send.py",
       "sha256": "17b8ba603184393e2e9ca0385e8bb57462bec43874d75e00a1d41779e2bab84b"
-    },
-    {
-      "path": "third_party/doubao-playwright-skill/README.md",
-      "sha256": "b96029109773067e597bd168909630f7ed9431933ecc51bd135fc44fb0c95a62"
     },
     {
       "path": "third_party/doubao-playwright-skill/requirements.txt",
@@ -1122,19 +1178,11 @@
       "sha256": "91d239199ba5132654b6ee69edff52de4bcd060dc66467da1ac44c50e57b9d39"
     },
     {
-      "path": "third_party/doubao-playwright-skill/UPSTREAM.md",
-      "sha256": "0cb23528102ab447fef361f9549e4e1cde48a43fde20aa37b904c37ac404aac7"
-    },
-    {
-      "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "f2b18e8ada2f611727cca61a1aaca6c5995df881b5f01d868faaf710ed6cc98f"
-    },
-    {
       "path": "uv.lock",
       "sha256": "cb40a8fbd1dcf981ab5fc6fbde13f455476a2d4cb550e1c768caa1bcb2e9f6b7"
     }
   ],
-  "file_count": 283,
+  "file_count": 295,
   "privacy_findings": [],
   "history": "No internal .git copied; initialize a new repository only after scanning.",
   "license_status": "Apache-2.0; third-party notices and licenses retained."

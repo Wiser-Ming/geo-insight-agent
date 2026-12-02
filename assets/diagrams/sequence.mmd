@@ -1,0 +1,33 @@
+sequenceDiagram
+    autonumber
+    actor User
+    participant UI as Workspace
+    participant API as FastAPI
+    participant Agent as LangGraph
+    participant Tools as Browser / Model / KB
+    participant Store as Local storage
+    User->>UI: Enter goal and run settings
+    UI->>API: Create run
+    API->>Store: Save plan and run state
+    API-->>UI: Run reference
+    UI->>API: Subscribe to persisted SSE events
+    API->>Agent: Execute research workflow
+    loop Each workflow stage
+      Agent->>Tools: Scoped collection, research or knowledge request
+      opt Browser requests human verification
+        Agent->>Store: Save paused state
+        API-->>UI: Show verification handoff
+        User->>Tools: Complete CAPTCHA manually in browser
+        User->>UI: Enter 已验证
+        UI->>API: Request resume
+        API->>Agent: Recheck browser and continue
+      end
+      Tools-->>Agent: Answer, source evidence or model output
+      Agent->>Store: Save result, references and usage
+      API-->>UI: Stage event and progress update
+    end
+    Agent->>Store: Save report and artifact revisions
+    API-->>UI: Present answer and deliverables
+    User->>UI: Open a claim or request an artifact edit
+    UI->>API: Read evidence / scoped revision
+    API-->>UI: Source detail / new saved revision
