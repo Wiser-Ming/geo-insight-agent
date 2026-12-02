@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "example_id": "doubao-chengdu-law-20261202",
+  "goal": "成都离婚律师推荐",
+  "platform": "Doubao consumer web",
+  "display_mode": "Saved real run opened in the project workspace",
+  "report_revision": 9,
+  "question_count": 5,
+  "rounds": 2,
+  "questions": [
+    "成都离婚律师推荐",
+    "成都有哪些口碑好的离婚律师或律所？",
+    "成都离婚律师一般怎么收费？",
+    "成都办理离婚诉讼需要准备哪些材料和流程？",
+    "成都擅长处理财产分割和子女抚养的婚姻家事律师有哪些？"
+  ],
+  "sampling": {
+    "planned": 10,
+    "imported": 10,
+    "failed": 0,
+    "pending": 0
+  },
+  "populations": {
+    "recommendation": 6,
+    "knowledge": 4
+  },
+  "outputs": {
+    "findings": 14,
+    "diagnoses": 3,
+    "knowledge_records": 7,
+    "strategies": 2,
+    "artifact_kinds": [
+      "content",
+      "website"
+    ]
+  },
+  "strategy_titles": [
+    "律师个人页补充婚姻家事方向的服务范围与咨询指引",
+    "成都离婚律师收费与咨询准备指南（未发布稿）"
+  ],
+  "article_title": "成都离婚律师收费与咨询准备指南",
+  "website_page": "https://m.mjlsh.com/index/shows/71/933.html",
+  "usage": {
+    "budget_limit_micros": 1500000,
+    "estimated_spent_micros": 779910,
+    "uncertain_micros": 36864
+  },
+  "interpretation": {
+    "recommendation_review": "Pending; candidate mentions are not approved recommendations.",
+    "professional_review": "Pending for generated content and website proposal.",
+    "publication": "Not performed by the agent.",
+    "marketing_effect": "Not measured by these screenshots."
+  },
+  "source_record_sha256": "6611c4202ba19e31c659a7629838bcb744dbc8ee70b276a4fc98d06ac54063c9",
+  "screenshots": [
+    {
+      "file": "01-overview.jpg",
+      "sha256": "8f7e06aefc1392f8aed6518cec9ad070aa89f73c25e5a063e62d565f9c463dc1"
+    },
+    {
+      "file": "02-sampling.jpg",
+      "sha256": "fecdd78b41a2c1e1eb70c931da1050907a584de85e47a0533e89fbd63607961b"
+    },
+    {
+      "file": "03-analysis.jpg",
+      "sha256": "5905a90f491e9ebd01dbd6e0b56ac9640932329cdeee86f328697473d26d5dc0"
+    },
+    {
+      "file": "04-diagnosis.jpg",
+      "sha256": "fd898dcba0548833a466b4ad036da79094456cc5edbbaa199b8d339cc74fdb1a"
+    },
+    {
+      "file": "05-knowledge.jpg",
+      "sha256": "812479773bc44c48708635782e907097cecf1804853e4c3089165577b4409518"
+    },
+    {
+      "file": "06-strategy.jpg",
+      "sha256": "a01a19afc0b7e7de6637bb1ba657376652a1c47023a41640e56f9e3cbd18bcb8"
+    },
+    {
+      "file": "07-website.jpg",
+      "sha256": "bba4c8361b36f0f4c2f813aba5401547176e8a8340f1fd2a330ac541c578441c"
+    },
+    {
+      "file": "08-article.jpg",
+      "sha256": "993a09c07d6cdf1b0caef3e22c245c8c96778f3b9aa9309995fab9c228170913"
+    },
+    {
+      "file": "09-retest.jpg",
+      "sha256": "7441a8fe6e543d5a310b9f2e9966d30137b1c96c7b07e12a25286251b6a6bd9f"
+    }
+  ]
+}

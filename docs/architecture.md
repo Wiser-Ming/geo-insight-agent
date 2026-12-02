@@ -4,7 +4,31 @@
 
 GEO Insight Agent connects a browser-based workspace, a Python agent application and an independently indexed knowledge environment. The architecture keeps three concerns explicit: what was observed, how an action was justified, and which version of a deliverable is being reviewed.
 
-## Architecture map
+## Visual orientation / 直观架构导览
+
+Start with these three complementary views, then use the editable technical diagrams below for module-level detail.
+
+### Business flow / 业务全流程
+
+![From observed answers to actionable deliverables](../assets/visuals/business-flow.png)
+
+Collection, analysis, method retrieval, strategy and deliverables form the application path. The dashed handoff marks user review and implementation; comparable retesting closes the business loop.
+
+### System layers / 系统分层
+
+![Layered architecture](../assets/visuals/system-map.png)
+
+The workspace communicates with the Python application over HTTP/SSE. The agent coordinates dedicated collection, research and model adapters, stores business state locally and accesses an independent knowledge environment through a read-only process bridge. The external-service connector groups application integrations; each service is accessed through its appropriate adapter.
+
+### Evidence to artifacts / 从依据到成果
+
+![Business and professional evidence supporting strategy](../assets/visuals/evidence-map.png)
+
+Business evidence supports a diagnosis; original professional passages and their applicability support the method. Strategies connect both paths to content, website proposals and retest plans.
+
+[See these stages in a real saved run →](live-walkthrough.md)
+
+## Detailed architecture map
 
 | View | Question it answers | Editable source |
 | --- | --- | --- |

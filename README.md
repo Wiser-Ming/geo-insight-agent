@@ -15,9 +15,9 @@ One workspace for answer collection, source research, strategy, content creation
 
 </div>
 
-![Research workspace example](assets/screenshots/workspace.png)
+![Real Doubao research run in the workspace](assets/live/01-overview.jpg)
 
-*Example interfaces use the bundled demonstration data.*
+*Real run: divorce-lawyer recommendations in Chengdu · 10 captured answers · deliverables pending professional review.*
 
 ## Overview
 
@@ -26,6 +26,22 @@ Generative Engine Optimization (GEO) concerns how businesses and content are und
 GEO Insight Agent connects those questions in an evidence-grounded research workspace. It combines authorized platform observations, public business pages, reproducible metrics and professional knowledge to produce concrete actions, complete articles, website change proposals and retest plans.
 
 It serves brand marketers, content teams, website owners and GEO practitioners preparing research and execution plans for clients. The consumer-web collection integration currently targets Doubao. Business evidence and professional method evidence remain separately traceable throughout the workflow.
+
+## Follow a real run
+
+A saved Doubao investigation used **5 questions across 2 rounds**, imported **10 answers**, and produced **3 diagnoses, 7 knowledge records, 2 strategies, an article and a website proposal**.
+
+![Actual sampling questions and import states](assets/live/02-sampling.jpg)
+
+The investigation then connected answers to grouped metrics, sources and business diagnoses. Its six recommendation observations and four knowledge observations retain separate populations and review states.
+
+![Actual findings and source populations](assets/live/03-analysis.jpg)
+
+Actions were translated into a page-specific before/after proposal and readable content. The screenshot below shows the saved website proposal; professional review and business confirmation remain part of implementation.
+
+![Actual website improvement proposal](assets/live/07-website.jpg)
+
+[Explore all nine real screenshots, article content and result summary →](docs/live-walkthrough.md)
 
 ## Business questions and deliverables
 
@@ -53,7 +69,14 @@ For a query such as “recommended divorce lawyers in Chengdu,” select the col
 
 Legal services are one use case. Recommendations depend on the actual question, available sources and industry requirements; qualified professionals should review externally published specialist content.
 
+![Business flow from observations to human implementation](assets/visuals/business-flow.png)
+
+<details>
+<summary>Expand the original technical workflow</summary>
+
 ![Research and delivery workflow](assets/diagrams/workflow.svg)
+
+</details>
 
 ## What the workspace delivers
 
@@ -81,7 +104,7 @@ Retest plans retain baseline questions, platform settings, rounds and metric def
 
 ## A workspace organized around the research task
 
-![Workspace interaction example](assets/demo.gif)
+![Workspace interaction with the built-in example](assets/demo.gif)
 
 | Workspace area | What users can do |
 | --- | --- |
@@ -95,7 +118,7 @@ Retest plans retain baseline questions, platform settings, rounds and metric def
 Progress comes from persisted service events. Human verification, missing information and budget stops are represented as actionable states.
 
 <details>
-<summary>Explore business research, knowledge, strategy, website and article views</summary>
+<summary>Explore the built-in example's business, knowledge, strategy, website and article views</summary>
 
 ### Business research
 
@@ -123,7 +146,16 @@ Progress comes from persisted service events. Human verification, missing inform
 
 The system combines a local workspace, an agent application, an independent knowledge service and local persistence. FastAPI serves the UI, business API and event stream. LangGraph coordinates collection, statistics, research and delivery. A separate Python environment provides knowledge retrieval and original passage lookup.
 
+![Layered system architecture](assets/visuals/system-map.png)
+
+Read the illustration from users, through the agent, to data/knowledge and external services. Browser, public-page and model access use their respective adapters; knowledge retrieval connects through the local read-only bridge.
+
+<details>
+<summary>Expand the original container and service architecture</summary>
+
 ![Container and service architecture](assets/diagrams/containers.svg)
+
+</details>
 
 | Layer | Components | Responsibility |
 | --- | --- | --- |
@@ -149,7 +181,14 @@ A strategy must explain **why this business needs an action** and **why the prop
 
 The knowledge service supports vector retrieval, keyword/full-text retrieval and Reciprocal Rank Fusion (RRF). The agent constructs queries from a diagnosis, reads original passages, checks quotations and knowledge versions, and evaluates platform and industry scope. Structured method cards help locate guidance; original passages support verification.
 
+![Business and method evidence behind each deliverable](assets/visuals/evidence-map.png)
+
+<details>
+<summary>Expand the original knowledge retrieval pipeline</summary>
+
 ![Knowledge retrieval and grounded strategy](assets/diagrams/knowledge.svg)
+
+</details>
 
 Retrieval relevance and method applicability are assessed separately. Google or Bing guidance is used within its stated scope rather than treated as Doubao's internal ranking rules. See the [knowledge guide](docs/knowledge-base.md).
 
@@ -287,6 +326,7 @@ uv run python scripts/verify_release.py
 | Guide | Contents |
 | --- | --- |
 | [Architecture](docs/architecture.md) | System context, containers, modules, knowledge and data boundaries |
+| [Real run walkthrough](docs/live-walkthrough.md) | Nine genuine screenshots connecting sampling, analysis, methods, strategy and deliverables |
 | [Agent workflow](docs/agent-workflow.md) | Stage contracts, review loops, verification and artifact revision |
 | [Evidence lineage](docs/evidence-lineage.md) | Metric populations, two evidence paths, versions and exports |
 | [Measurement and retesting](docs/evaluation.md) | Visibility metrics, review coverage, baselines and comparable follow-up |

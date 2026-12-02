@@ -19,11 +19,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "8e342e6be6c921e5e8a3ec235c5e08903459578cc3f8e51be513a1d0bcb1d200"
+      "sha256": "95ddca47736523f5a31d8f68bca368e4edc0f3aa2bd5931e3774f19ff7f49f04"
     },
     {
       "path": "README.zh-CN.md",
-      "sha256": "5ca05dac0e2eeb1e5541ef85d5d82ca93c52e7eb65cf02766bc763d69ca4b7a7"
+      "sha256": "8567e75f0e4d5bb6a98c60c50ffd0916665d1bdbb13fbf5a7491fd78b8f78a79"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -86,6 +86,46 @@
       "sha256": "77e73787936b1b7a72074defc9725d66bca015826e0bce0ab41b9b468af8792c"
     },
     {
+      "path": "assets/live/01-overview.jpg",
+      "sha256": "8f7e06aefc1392f8aed6518cec9ad070aa89f73c25e5a063e62d565f9c463dc1"
+    },
+    {
+      "path": "assets/live/02-sampling.jpg",
+      "sha256": "fecdd78b41a2c1e1eb70c931da1050907a584de85e47a0533e89fbd63607961b"
+    },
+    {
+      "path": "assets/live/03-analysis.jpg",
+      "sha256": "5905a90f491e9ebd01dbd6e0b56ac9640932329cdeee86f328697473d26d5dc0"
+    },
+    {
+      "path": "assets/live/04-diagnosis.jpg",
+      "sha256": "fd898dcba0548833a466b4ad036da79094456cc5edbbaa199b8d339cc74fdb1a"
+    },
+    {
+      "path": "assets/live/05-knowledge.jpg",
+      "sha256": "812479773bc44c48708635782e907097cecf1804853e4c3089165577b4409518"
+    },
+    {
+      "path": "assets/live/06-strategy.jpg",
+      "sha256": "a01a19afc0b7e7de6637bb1ba657376652a1c47023a41640e56f9e3cbd18bcb8"
+    },
+    {
+      "path": "assets/live/07-website.jpg",
+      "sha256": "bba4c8361b36f0f4c2f813aba5401547176e8a8340f1fd2a330ac541c578441c"
+    },
+    {
+      "path": "assets/live/08-article.jpg",
+      "sha256": "993a09c07d6cdf1b0caef3e22c245c8c96778f3b9aa9309995fab9c228170913"
+    },
+    {
+      "path": "assets/live/09-retest.jpg",
+      "sha256": "7441a8fe6e543d5a310b9f2e9966d30137b1c96c7b07e12a25286251b6a6bd9f"
+    },
+    {
+      "path": "assets/live/run-summary.json",
+      "sha256": "2196ca20d2baf13750eea298efbc5d3dfaa2b32adfc64595f78701ce7aaf6673"
+    },
+    {
       "path": "assets/screenshots/article.png",
       "sha256": "19738c49693a62453b23b4872cd03cdbcbbe2f11e2fb6d8e7b47a612969e2401"
     },
@@ -118,6 +158,18 @@
       "sha256": "974a3f572161d9b39e18f59e5a074f60298ef74a9c72f1f5bcd497c21398f398"
     },
     {
+      "path": "assets/visuals/business-flow.png",
+      "sha256": "df84429dda4ae56393064e155f14d44b9f74969e3d151bccecf20047621463b5"
+    },
+    {
+      "path": "assets/visuals/evidence-map.png",
+      "sha256": "20be34944910c5f15e67f6d2ec1d7e3f40ea8dceb0ef3ac8b253a7c77045abb0"
+    },
+    {
+      "path": "assets/visuals/system-map.png",
+      "sha256": "d7bc7bdf54c8e24d8ad2b9a9ebd66a86197bfa19e591de4d102634f3d13c9dc2"
+    },
+    {
       "path": "assets/workflow.mmd",
       "sha256": "055b47e68b4a694447c0f91437b7a2e43ce6e89b7ec86b84cc5b2480fe4dea58"
     },
@@ -131,7 +183,7 @@
     },
     {
       "path": "docs/architecture.md",
-      "sha256": "9589eb7167e1764a328916c9d3088e85baf9344dd9c251fdc9b4ddeb9267087b"
+      "sha256": "9735bb3130f106c89e263b16e31fdd33aacc0da9ffe137d79f258b0b554fd379"
     },
     {
       "path": "docs/configuration.md",
@@ -152,6 +204,10 @@
     {
       "path": "docs/knowledge-base.md",
       "sha256": "14fa8864d947a58253dd875adfbdb1c34d19faf92f9b64eaf3a1d993bd7e31f5"
+    },
+    {
+      "path": "docs/live-walkthrough.md",
+      "sha256": "6e42d1cc87e1c6f6a75b0c3e76e76fade692bf82ededbae1b5008d7c8d6d889e"
     },
     {
       "path": "docs/ui-design.md",
@@ -1182,7 +1238,7 @@
       "sha256": "cb40a8fbd1dcf981ab5fc6fbde13f455476a2d4cb550e1c768caa1bcb2e9f6b7"
     }
   ],
-  "file_count": 295,
+  "file_count": 309,
   "privacy_findings": [],
   "history": "No internal .git copied; initialize a new repository only after scanning.",
   "license_status": "Apache-2.0; third-party notices and licenses retained."
