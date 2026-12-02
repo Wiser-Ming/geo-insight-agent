@@ -1,0 +1,13 @@
+{
+  "diagnosis_id": null,
+  "problem_type": null,
+  "problem_description": null,
+  "related_search_intents": [],
+  "observation_evidence_ids": [],
+  "company_evidence_ids": [],
+  "website_evidence_ids": [],
+  "competitor_evidence_ids": [],
+  "confirmed_findings": [],
+  "optimization_hypotheses": [],
+  "limitations": []
+}

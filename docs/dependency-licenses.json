@@ -1,0 +1,2650 @@
+[
+  {
+    "scope": "root",
+    "package": "aiosqlite",
+    "version": "0.22.1",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "annotated-doc",
+    "version": "0.0.7",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "annotated-types",
+    "version": "0.8.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "anyio",
+    "version": "4.16.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "attrs",
+    "version": "26.1.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "certifi",
+    "version": "2026.11.20",
+    "license_expression": "",
+    "license_metadata": "MPL-2.0",
+    "license_classifiers": [
+      "Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "cffi",
+    "version": "2.1.1",
+    "license_expression": "MIT-0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "charset-normalizer",
+    "version": "3.5.3",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "click",
+    "version": "8.5.1",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "colorama",
+    "version": "0.4.6",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "cryptography",
+    "version": "50.0.2",
+    "license_expression": "Apache-2.0 OR BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "distro",
+    "version": "1.9.0",
+    "license_expression": "",
+    "license_metadata": "Apache License, Version 2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "fastapi",
+    "version": "0.165.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "geo-insight",
+    "version": "0.1.0",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "metadata_missing"
+  },
+  {
+    "scope": "root",
+    "package": "greenlet",
+    "version": "3.5.6",
+    "license_expression": "MIT AND PSF-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "h11",
+    "version": "0.16.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "httpcore",
+    "version": "1.0.9",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "httpcore2",
+    "version": "2.16.2",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "httpx",
+    "version": "0.29.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "httpx-sse",
+    "version": "0.4.3",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "httpx2",
+    "version": "2.16.2",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "idna",
+    "version": "3.20",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "iniconfig",
+    "version": "2.3.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "Jinja2",
+    "version": "3.1.6",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "jsonpatch",
+    "version": "1.48",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "jsonpointer",
+    "version": "3.12",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "jsonschema",
+    "version": "4.26.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langchain-core",
+    "version": "1.8.5",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langchain-protocol",
+    "version": "0.0.22",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langgraph",
+    "version": "1.2.24",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langgraph-checkpoint",
+    "version": "4.3.2",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langgraph-checkpoint-sqlite",
+    "version": "3.1.3",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langgraph-prebuilt",
+    "version": "1.1.3",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langgraph-sdk",
+    "version": "0.4.14",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "langsmith",
+    "version": "0.16.2",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "markdown-it-py",
+    "version": "4.3.0",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "MarkupSafe",
+    "version": "3.0.4",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "mcp",
+    "version": "1.30.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "mdurl",
+    "version": "0.1.2",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "opentelemetry-api",
+    "version": "1.45.2",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "orjson",
+    "version": "3.13.0",
+    "license_expression": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License",
+      "MIT License",
+      "Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "ormsgpack",
+    "version": "1.13.1",
+    "license_expression": "Apache-2.0 OR MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License",
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "packaging",
+    "version": "26.4",
+    "license_expression": "Apache-2.0 OR BSD-2-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "playwright",
+    "version": "1.65.2",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "pluggy",
+    "version": "1.7.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "pycparser",
+    "version": "3.12",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "pydantic",
+    "version": "2.14.4",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "pydantic-settings",
+    "version": "2.16.3",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "pydantic_core",
+    "version": "2.50.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "Pygments",
+    "version": "2.21.0",
+    "license_expression": "BSD-2-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "PyJWT",
+    "version": "2.15.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "pytest",
+    "version": "9.2.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "python-dotenv",
+    "version": "1.2.4",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "python-multipart",
+    "version": "0.0.34",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "pywin32",
+    "version": "312",
+    "license_expression": "",
+    "license_metadata": "PSF",
+    "license_classifiers": [
+      "Python Software Foundation License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "PyYAML",
+    "version": "6.0.4",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "referencing",
+    "version": "0.37.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "requests",
+    "version": "2.34.2",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "requests-toolbelt",
+    "version": "1.0.0",
+    "license_expression": "",
+    "license_metadata": "Apache 2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "rpds-py",
+    "version": "2026.9.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "sniffio",
+    "version": "1.3.1",
+    "license_expression": "",
+    "license_metadata": "MIT OR Apache-2.0",
+    "license_classifiers": [
+      "MIT License",
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "sqlite-vec",
+    "version": "0.1.9",
+    "license_expression": "",
+    "license_metadata": "MIT License, Apache License, Version 2.0",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "sse-starlette",
+    "version": "3.7.1",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "starlette",
+    "version": "1.10.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "tenacity",
+    "version": "9.2.1",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "truststore",
+    "version": "0.10.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "typing-inspection",
+    "version": "0.4.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "typing_extensions",
+    "version": "4.16.0",
+    "license_expression": "PSF-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "tzdata",
+    "version": "2026.6",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "urllib3",
+    "version": "2.8.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "uuid_utils",
+    "version": "0.20.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "uvicorn",
+    "version": "0.55.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "websockets",
+    "version": "17.4",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "xxhash",
+    "version": "4.1.0",
+    "license_expression": "",
+    "license_metadata": "BSD-2-Clause",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "root",
+    "package": "zstandard",
+    "version": "0.25.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "accelerate",
+    "version": "1.16.0",
+    "license_expression": "",
+    "license_metadata": "Apache",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "ag-ui-protocol",
+    "version": "1.0.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "aiofile",
+    "version": "3.12.3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "annotated-doc",
+    "version": "0.0.7",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "annotated-types",
+    "version": "0.8.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "anyio",
+    "version": "4.16.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "attrs",
+    "version": "26.1.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "beartype",
+    "version": "0.23.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "beautifulsoup4",
+    "version": "4.15.0",
+    "license_expression": "",
+    "license_metadata": "MIT License",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "cachetools",
+    "version": "8.0.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "caio",
+    "version": "0.12.10",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "certifi",
+    "version": "2026.11.20",
+    "license_expression": "",
+    "license_metadata": "MPL-2.0",
+    "license_classifiers": [
+      "Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "cffi",
+    "version": "2.1.1",
+    "license_expression": "MIT-0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "charset-normalizer",
+    "version": "3.5.3",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "click",
+    "version": "8.5.1",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "cloudpickle",
+    "version": "3.1.3",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "colorama",
+    "version": "0.4.6",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "colorlog",
+    "version": "6.12.0",
+    "license_expression": "",
+    "license_metadata": "MIT License",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "cryptography",
+    "version": "50.0.2",
+    "license_expression": "Apache-2.0 OR BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "cyclopts",
+    "version": "5.6.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "defusedxml",
+    "version": "0.7.1",
+    "license_expression": "",
+    "license_metadata": "PSFL",
+    "license_classifiers": [
+      "Python Software Foundation License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "deprecation",
+    "version": "2.1.0",
+    "license_expression": "",
+    "license_metadata": "Apache 2",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "dill",
+    "version": "0.4.1",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "dnspython",
+    "version": "2.9.2",
+    "license_expression": "ISC",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "doclang",
+    "version": "0.10.1",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "docling",
+    "version": "2.152.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "docling-core",
+    "version": "2.108.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "docling-ibm-models",
+    "version": "4.0.4",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "docling-parse",
+    "version": "7.27.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "docling-slim",
+    "version": "2.152.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "docstring_parser",
+    "version": "0.18.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "email-validator",
+    "version": "2.4.0",
+    "license_expression": "",
+    "license_metadata": "Unlicense",
+    "license_classifiers": [
+      "The Unlicense (Unlicense)"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "et_xmlfile",
+    "version": "2.0.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "exceptiongroup",
+    "version": "1.3.2",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "executing",
+    "version": "2.3.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "Faker",
+    "version": "40.63.0",
+    "license_expression": "",
+    "license_metadata": "MIT License",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "fastmcp",
+    "version": "4.2.6",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "fastmcp-slim",
+    "version": "4.2.6",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "filelock",
+    "version": "4.3.2",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "filetype",
+    "version": "1.2.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "flatbuffers",
+    "version": "25.12.19",
+    "license_expression": "",
+    "license_metadata": "Apache 2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "fsspec",
+    "version": "2026.9.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "genai-prices",
+    "version": "0.2.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "geo-kb",
+    "version": "0.1.0",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "metadata_missing"
+  },
+  {
+    "scope": "knowledge",
+    "package": "googleapis-common-protos",
+    "version": "1.76.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "griffelib",
+    "version": "2.4.1",
+    "license_expression": "ISC",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "h11",
+    "version": "0.16.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "haiku.rag-slim",
+    "version": "0.114.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "hf-xet",
+    "version": "1.8.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "httpcore",
+    "version": "1.0.9",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "httpcore2",
+    "version": "2.17.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "httpx",
+    "version": "0.29.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "httpx2",
+    "version": "2.17.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "huggingface_hub",
+    "version": "1.33.0",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "idna",
+    "version": "3.20",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "iniconfig",
+    "version": "2.3.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "jieba",
+    "version": "0.42.1",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "Jinja2",
+    "version": "3.1.6",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "jiter",
+    "version": "0.19.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "joblib",
+    "version": "1.6.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "joserfc",
+    "version": "1.8.0",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "jsonref",
+    "version": "1.1.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "jsonschema",
+    "version": "4.26.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "jsonschema-path",
+    "version": "0.5.0",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "lance-namespace",
+    "version": "0.13.0",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "lance-namespace-urllib3-client",
+    "version": "0.13.0",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "lancedb",
+    "version": "0.41.0",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "langcodes",
+    "version": "3.5.1",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "latex2mathml",
+    "version": "3.81.1",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "logfire",
+    "version": "6.1.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "logfire-api",
+    "version": "6.1.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "logfire-cli",
+    "version": "0.1.21",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "logfire-sdk",
+    "version": "6.1.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "lxml",
+    "version": "6.2.1",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "mail-parser",
+    "version": "4.13.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "markdown-it-py",
+    "version": "4.3.0",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "marko",
+    "version": "2.2.5",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "MarkupSafe",
+    "version": "3.0.4",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "mcp",
+    "version": "2.3.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "mcp-types",
+    "version": "2.3.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "mdurl",
+    "version": "0.1.2",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "mpire",
+    "version": "2.10.2",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "mpmath",
+    "version": "1.3.0",
+    "license_expression": "",
+    "license_metadata": "BSD",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "multiprocess",
+    "version": "0.70.19",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "narwhals",
+    "version": "2.30.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "networkx",
+    "version": "3.7",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "numpy",
+    "version": "2.5.5",
+    "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "olefile",
+    "version": "0.47",
+    "license_expression": "",
+    "license_metadata": "BSD",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "omegaconf",
+    "version": "2.4.0",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "onnxruntime",
+    "version": "1.32.0",
+    "license_expression": "",
+    "license_metadata": "MIT License",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "openai",
+    "version": "3.62.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "openapi-pydantic",
+    "version": "0.6.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opencv-python-headless",
+    "version": "4.14.0.94",
+    "license_expression": "",
+    "license_metadata": "Apache 2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "openpyxl",
+    "version": "3.1.5",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-api",
+    "version": "1.45.3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-exporter-http-transport",
+    "version": "0.66b3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-exporter-otlp-common",
+    "version": "0.66b3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-exporter-otlp-proto-common",
+    "version": "1.45.3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-exporter-otlp-proto-http",
+    "version": "1.45.3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-instrumentation",
+    "version": "0.66b3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-instrumentation-httpx",
+    "version": "0.66b3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-proto",
+    "version": "1.45.3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-sdk",
+    "version": "1.45.3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-semantic-conventions",
+    "version": "0.66b3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "opentelemetry-util-http",
+    "version": "0.66b3",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "packaging",
+    "version": "26.4",
+    "license_expression": "Apache-2.0 OR BSD-2-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pandas",
+    "version": "3.1.2",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pathable",
+    "version": "0.6.0",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pathspec",
+    "version": "1.1.1",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Mozilla Public License 2.0 (MPL 2.0)"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pillow",
+    "version": "13.0.0",
+    "license_expression": "MIT-CMU",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "platformdirs",
+    "version": "4.14.9",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pluggy",
+    "version": "1.7.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "polyfactory",
+    "version": "3.5.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "protobuf",
+    "version": "7.36.2",
+    "license_expression": "",
+    "license_metadata": "3-Clause BSD License",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "psutil",
+    "version": "7.2.2",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "py-key-value-aio",
+    "version": "0.5.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pyarrow",
+    "version": "24.0.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pyclipper",
+    "version": "1.4.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "OSI Approved",
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pycparser",
+    "version": "3.12",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic",
+    "version": "2.14.4",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic-ai-slim",
+    "version": "2.71.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic-graph",
+    "version": "2.71.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic-monty",
+    "version": "1.6.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic-monty-client",
+    "version": "1.6.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic-monty-runtime",
+    "version": "1.6.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic-settings",
+    "version": "2.16.3",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pydantic_core",
+    "version": "2.50.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "Pygments",
+    "version": "2.21.0",
+    "license_expression": "BSD-2-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "PyJWT",
+    "version": "2.15.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pylance",
+    "version": "14.0.3",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pylatexenc",
+    "version": "2.11",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pypdfium2",
+    "version": "5.15.2",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause, Apache-2.0, dependency licenses",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pyperclip",
+    "version": "1.11.0",
+    "license_expression": "",
+    "license_metadata": "BSD",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pytest",
+    "version": "9.2.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "python-dateutil",
+    "version": "4.0.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "python-docx",
+    "version": "1.2.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "python-dotenv",
+    "version": "1.2.4",
+    "license_expression": "",
+    "license_metadata": "BSD-3-Clause",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "python-multipart",
+    "version": "0.0.34",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "python-oxmsg",
+    "version": "0.0.2",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "python-pptx",
+    "version": "1.0.2",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "pywin32",
+    "version": "312",
+    "license_expression": "",
+    "license_metadata": "PSF",
+    "license_classifiers": [
+      "Python Software Foundation License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "PyYAML",
+    "version": "6.0.4",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "rapidocr",
+    "version": "3.10.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "referencing",
+    "version": "0.37.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "regex",
+    "version": "2026.11.30",
+    "license_expression": "Apache-2.0 AND CNRI-Python",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "requests",
+    "version": "2.34.2",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "rich",
+    "version": "15.0.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "rich-rst",
+    "version": "2.2.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "rpds-py",
+    "version": "2026.9.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "rtree",
+    "version": "1.4.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "safetensors",
+    "version": "0.8.0",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "scikit-learn",
+    "version": "1.9.1",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "scipy",
+    "version": "1.18.1",
+    "license_expression": "",
+    "license_metadata": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permitted provided that the following conditions\n are met:\n\n 1. Redistributions of source code must retain the above copyright\n    notice, this list of conditions and the following disclaimer.\n\n 2. Redistributions in binary form must reproduce the above\n    copyright notice, this list of conditions and the following\n    disclaimer in the documentation and/or other materials provided\n    with the distribution.\n\n 3. Neither ",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "semchunk",
+    "version": "3.2.5",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "sentence-transformers",
+    "version": "5.7.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "setuptools",
+    "version": "84.2.1",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "shapely",
+    "version": "2.2.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "shellingham",
+    "version": "1.5.4",
+    "license_expression": "",
+    "license_metadata": "ISC License",
+    "license_classifiers": [
+      "ISC License (ISCL)"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "six",
+    "version": "1.17.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "sniffio",
+    "version": "1.3.1",
+    "license_expression": "",
+    "license_metadata": "MIT OR Apache-2.0",
+    "license_classifiers": [
+      "MIT License",
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "soupsieve",
+    "version": "4.1.4",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "sse-starlette",
+    "version": "3.7.1",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "starlette",
+    "version": "1.10.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "sympy",
+    "version": "1.14.0",
+    "license_expression": "",
+    "license_metadata": "BSD",
+    "license_classifiers": [
+      "BSD License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tabulate",
+    "version": "0.10.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "textual-image",
+    "version": "0.14.4",
+    "license_expression": "LGPL-3.0-or-later",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "threadpoolctl",
+    "version": "3.8.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tiktoken",
+    "version": "0.14.0",
+    "license_expression": "",
+    "license_metadata": "MIT License\n\nCopyright (c) 2022 OpenAI, Shantanu Jain\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions o",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tokenizers",
+    "version": "0.23.3",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "Apache Software License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "torch",
+    "version": "2.15.0",
+    "license_expression": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "torchvision",
+    "version": "0.29.2",
+    "license_expression": "",
+    "license_metadata": "BSD",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tqdm",
+    "version": "4.70.1",
+    "license_expression": "",
+    "license_metadata": "MPL-2.0 AND MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "transformers",
+    "version": "5.24.1",
+    "license_expression": "",
+    "license_metadata": "Apache 2.0 License",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tree-sitter",
+    "version": "0.26.1",
+    "license_expression": "",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tree-sitter-c",
+    "version": "0.24.2",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tree-sitter-javascript",
+    "version": "0.25.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tree-sitter-python",
+    "version": "0.25.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tree-sitter-typescript",
+    "version": "0.23.2",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "truststore",
+    "version": "0.10.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "typer",
+    "version": "0.26.8",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "typing-inspection",
+    "version": "0.4.5",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "typing_extensions",
+    "version": "4.16.0",
+    "license_expression": "PSF-2.0",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "tzdata",
+    "version": "2026.6",
+    "license_expression": "",
+    "license_metadata": "Apache-2.0",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "uncalled-for",
+    "version": "0.6.3",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "urllib3",
+    "version": "2.8.0",
+    "license_expression": "MIT",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "uvicorn",
+    "version": "0.55.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "watchfiles",
+    "version": "1.3.0",
+    "license_expression": "",
+    "license_metadata": "MIT",
+    "license_classifiers": [
+      "MIT License"
+    ],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "websockets",
+    "version": "17.4",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "wrapt",
+    "version": "2.5.2",
+    "license_expression": "BSD-2-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "xlsxwriter",
+    "version": "3.3.5",
+    "license_expression": "BSD-2-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  },
+  {
+    "scope": "knowledge",
+    "package": "zstandard",
+    "version": "0.25.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata": "",
+    "license_classifiers": [],
+    "status": "declared_metadata"
+  }
+]

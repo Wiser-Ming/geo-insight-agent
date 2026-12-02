@@ -1,0 +1,41 @@
+[project]
+name = "geo-insight"
+version = "0.1.0"
+description = "Evidence-grounded GEO research workspace"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.135,<1",
+    "jinja2>=3.1,<4",
+    "langgraph>=1,<2",
+    "langgraph-checkpoint-sqlite>=3,<4",
+    "markdown-it-py>=3,<5",
+    "mcp>=1.28,<2",
+    "playwright>=1.51,<2",
+    "pydantic>=2,<3",
+    "tzdata>=2024",
+    "uvicorn>=0.34,<1",
+]
+
+[project.scripts]
+geo-insight = "geo_insight.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/geo_insight"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"skills" = "geo_insight/runtime_skills"
+"third_party/doubao-playwright-skill" = "geo_insight/vendor/doubao-playwright-skill"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28,<1",
+    "pytest>=8,<10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

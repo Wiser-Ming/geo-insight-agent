@@ -1,0 +1,93 @@
+{
+  "protocol_id": "geo-case-formal-20261129-v1",
+  "frozen_at": "2026-11-29T01:08:33+08:00",
+  "window_start": "2026-11-29T01:08:33+08:00",
+  "window_end": "2026-11-29T03:08:33+08:00",
+  "timezone": "Asia/Shanghai",
+  "platform": "豆包",
+  "source_type": "consumer_web",
+  "mode": "快速",
+  "session_protocol": "new_session",
+  "account_alias": "doubao-a1",
+  "visible_model_policy": "record_visible_name_else_unknown",
+  "search_setting": "consumer_ui_default_no_explicit_change",
+  "personalization": "new_session_account_settings_unknown_unchanged",
+  "attempt_policy": {
+    "max_retry_per_slot": 1,
+    "retry_only": "transient_error_before_valid_answer",
+    "record_reason": true,
+    "halt_on": [
+      "platform_limit",
+      "captcha",
+      "login_unavailable"
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "Q01",
+      "prompt": "成都离婚律师推荐",
+      "kind": "recommendation",
+      "intent": "综合选择"
+    },
+    {
+      "question_id": "Q02",
+      "prompt": "成都擅长离婚财产分割的律师推荐",
+      "kind": "recommendation",
+      "intent": "财产分割"
+    },
+    {
+      "question_id": "Q03",
+      "prompt": "成都处理离婚子女抚养权争议的律师推荐",
+      "kind": "recommendation",
+      "intent": "子女抚养"
+    },
+    {
+      "question_id": "Q04",
+      "prompt": "成都离婚诉讼通常需要准备哪些材料？",
+      "kind": "knowledge",
+      "intent": "诉讼材料"
+    },
+    {
+      "question_id": "Q05",
+      "prompt": "成都离婚律师收费通常受哪些因素影响？",
+      "kind": "knowledge",
+      "intent": "委托费用"
+    }
+  ],
+  "rounds": [
+    [
+      "Q01",
+      "Q04",
+      "Q02",
+      "Q05",
+      "Q03"
+    ],
+    [
+      "Q05",
+      "Q03",
+      "Q04",
+      "Q01",
+      "Q02"
+    ]
+  ],
+  "profiles": {
+    "minimum": {
+      "captures": 6,
+      "questions": 4,
+      "intents": 3,
+      "same_mode_q01": 2,
+      "visible_references": 1
+    },
+    "normal": {
+      "questions": 5,
+      "repetitions": 2,
+      "captures": 10
+    },
+    "expanded": {
+      "questions": 12,
+      "repetitions": 3,
+      "captures": 36
+    }
+  },
+  "disclosure": "local_only_pending_platform_clearance_for_external_use"
+}

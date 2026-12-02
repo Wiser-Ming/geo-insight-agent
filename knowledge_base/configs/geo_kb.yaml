@@ -1,0 +1,20 @@
+extraction:
+  # 使用本机现有 DeepSeek API；仅处理标注为 public 的资料
+  model: deepseek-flash
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  temperature: 0.1
+  max_output_tokens: 6144
+  max_chars_per_doc: 22000
+  # 全部提炼调用的输入 token 上限（预算约束，超出即停止并报错）
+  max_total_input_tokens: 2000000
+  max_calls_per_run: 80
+  prompt_version: geo-card-v1
+  request_timeout: 180
+
+search:
+  default_limit: 8
+  rrf_k: 60
+  keyword_weight: 0.8
+  candidate_factor: 5
+  expand_context: true

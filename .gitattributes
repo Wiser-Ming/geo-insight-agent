@@ -1,0 +1,2 @@
+# Keep the reviewed release manifest byte-exact across Windows and POSIX checkouts.
+* -text

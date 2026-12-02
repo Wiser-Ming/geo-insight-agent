@@ -1,0 +1,40 @@
+# GEO 专业知识库 — haiku.rag 运行时配置
+# 版本锁定：haiku-rag-slim==0.114.0 / docling==2.152.0 / lancedb==0.41.0
+#
+# 嵌入模型选用本地 sentence-transformers 多语言模型：
+#   - 不将任何文档内容发送给外部 Embedding 服务（隐私约束）
+#   - 384 维，中英文同向量空间，CPU 可运行（内存约 0.5 GB）
+#   - 该模型不需要 query/passage 前缀，与 haiku.rag 的
+#     sentence-transformers provider 限制兼容
+embeddings:
+  model:
+    provider: sentence-transformers
+    name: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+    vector_dim: 384
+  batch_size: 16
+
+search:
+  limit: 8
+  max_context_chars: 6000
+  fts_language: English
+
+processing:
+  # 384 token 切片，保留章节标题与父文档关联
+  chunk_size: 384
+  # 大 PDF 分片转换，控制 docling 峰值内存
+  split_pages: 8
+  chunker_type: hybrid
+  chunking_merge_peers: true
+  extract_pdf_attachments: false
+  pictures: none
+  conversion_options:
+    do_ocr: false
+    do_table_structure: true
+    table_mode: fast
+    # 不抓取网页远端图片：避免入库时访问外部图床、拖慢或卡住构建
+    fetch_remote_images: false
+
+qa:
+  model:
+    provider: ollama
+    name: qwen3.8

@@ -1,0 +1,125 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Doubao skill DOM fixture</title>
+<style>
+  [data-testid="message_text_content"] { white-space: pre-wrap; }
+</style>
+<main>
+  <button data-testid="create_conversation_button">新对话</button>
+  <div data-testid="chat_input_input"><div contenteditable="true" role="textbox" style="white-space: pre-wrap"></div></div>
+  <button data-testid="chat_input_send_button">发送</button>
+  <aside data-testid="reference_panel">
+    <a href="https://example.org/reference">参考来源</a>
+  </aside>
+</main>
+<script>
+  const input = document.querySelector('[contenteditable="true"]');
+  const send = document.querySelector('[data-testid="chat_input_send_button"]');
+  const reset = document.querySelector('[data-testid="create_conversation_button"]');
+  let messages = null;
+  let count = 0;
+
+  function messageList() {
+    if (!messages) {
+      messages = document.createElement('div');
+      messages.dataset.testid = 'message-list';
+      messages.id = 'messages';
+      document.querySelector('main').append(messages);
+    }
+    return messages;
+  }
+
+  function union(html) {
+    const node = document.createElement('div');
+    node.dataset.testid = 'union_message';
+    node.innerHTML = html;
+    messageList().append(node);
+    return node;
+  }
+
+  function complete(reply, text) {
+    const receive = reply.querySelector('[data-testid="receive_message"]');
+    receive.querySelector('[data-testid="message_text_content"]').textContent = text;
+    const stop = receive.querySelector('[data-testid="stop_generating"]');
+    if (stop) stop.remove();
+    const bar = receive.querySelector('[data-testid="message_action_bar"]');
+    if (bar) {
+      bar.style.opacity = '1';
+      bar.style.pointerEvents = 'auto';
+      if (!bar.querySelector('[data-testid="message_action_copy"]')) {
+        bar.insertAdjacentHTML('beforeend',
+          '<button data-testid="message_action_copy">复制</button>');
+      }
+    }
+  }
+
+  send.onclick = () => {
+    const text = (input.innerText || '').trim();
+    if (!text) return;
+    count += 1;
+    window.__sendCount = (window.__sendCount || 0) + 1;
+    union('<div data-testid="send_message"><div data-testid="message_text_content"></div></div>')
+      .querySelector('[data-testid="message_text_content"]').textContent = text;
+    const reply = union('<div data-testid="receive_message">' +
+      '<div data-testid="message_text_content"></div>' +
+      '<div data-testid="message_action_bar" style="opacity:0;pointer-events:none"></div>' +
+      '<span data-testid="stop_generating">停止生成</span></div>');
+    reply.querySelector('[data-testid="message_text_content"]').textContent = '正在生成';
+    if (text.includes('流式')) {
+      setTimeout(() => {
+        reply.querySelector('[data-testid="message_text_content"]').textContent = '流式第一段';
+      }, 700);
+      setTimeout(() => {
+        complete(reply, '流式第一段，流式第二段。');
+      }, 2600);
+    } else if (text.includes('无完成标记')) {
+      reply.querySelector('[data-testid="message_text_content"]').textContent = '只有片段没有完成标记';
+      reply.querySelector('[data-testid="stop_generating"]').remove();
+    } else {
+      setTimeout(() => {
+        complete(reply, '测试回答正文段落。引用标记 ' +
+          '<a href="https://example.org/ref-1">[1]</a>');
+      }, 500);
+    }
+    input.innerHTML = '';
+  };
+
+  reset.onclick = () => {
+    if (messages) messages.replaceChildren();
+    input.innerHTML = '';
+  };
+</script>
+
+<script>
+  window.mountCitationTurn = (scenario) => {
+    if (messages) messages.replaceChildren();
+    for (const panel of document.querySelectorAll('[data-test-fixture-panel]')) panel.remove();
+    union('<div data-testid="send_message"><div data-testid="message_text_content">早一轮</div></div>');
+    union('<div data-testid="receive_message"><div data-testid="message_text_content"><a data-testid="inline_citation" href="https://example.org/previous">[8]</a></div></div>');
+    union('<div data-testid="send_message"><div data-testid="message_text_content">引用问题</div></div>');
+    const reply = union('<div data-testid="receive_message">' +
+      '<div data-testid="message_text_content">😀来源<span data-testid="inline_citation" data-reference-ordinal="2">[1]</span> 其他 <a href="https://example.org/ordinary">[1]</a></div>' +
+      '<button data-testid="message_action_copy">复制</button></div>');
+    const answer = reply.querySelector('[data-testid="receive_message"]');
+    const body = answer.querySelector('[data-testid="message_text_content"]');
+    if (scenario === 'empty') {
+      body.textContent = '完整正文。';
+      answer.insertAdjacentHTML('beforeend', '<span data-testid="message_no_references">没有显示引用</span>');
+      return;
+    }
+    if (scenario === 'partial') {
+      body.insertAdjacentHTML('beforeend', '<span data-testid="inline_citation" aria-label="仅有图标"> </span>');
+    }
+    answer.insertAdjacentHTML('beforeend', '<button data-testid="message_reference_toggle" aria-controls="active-references" aria-expanded="false">参考来源</button>');
+    document.body.insertAdjacentHTML('beforeend',
+      '<aside data-testid="reference_panel" data-test-fixture-panel id="active-references" hidden>' +
+      '<a href="https://example.org/first">来源一</a><a href="https://example.org/second">来源二</a></aside>');
+    answer.querySelector('[aria-controls]').onclick = (event) => {
+      window.__referenceClicks = (window.__referenceClicks || 0) + 1;
+      if (scenario === 'closed') return;
+      event.target.setAttribute('aria-expanded', 'true');
+      document.querySelector('#active-references').hidden = false;
+      if (scenario === 'swap') answer.replaceWith(answer.cloneNode(true));
+    };
+  };
+</script>

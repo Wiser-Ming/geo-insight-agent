@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8">
+<main>
+  <button id="new">New chat</button>
+  <form id="compose">
+    <textarea id="question" aria-label="Question"></textarea>
+    <button id="send">Send</button>
+  </form>
+  <section id="prompt" hidden></section>
+  <section id="answer" hidden></section>
+  <button id="generating" hidden>Stop</button>
+  <button id="completed" hidden>Copy response</button>
+  <aside id="panel" hidden><a href="https://evidence.example/case">Reference page</a></aside>
+  <p id="login" hidden>Sign in to continue</p>
+  <p id="blocked" hidden>Restricted</p>
+  <p id="mode">Fast</p>
+</main>
+<script>
+  const byId = (id) => document.getElementById(id);
+  let current = 0;
+  let tick;
+  byId("new").onclick = () => {
+    clearTimeout(tick);
+    current++;
+    history.pushState({}, "", "/chat/" + current);
+    byId("question").value = "";
+    for (const id of ["prompt", "answer", "generating", "completed", "panel"]) {
+      byId(id).hidden = true;
+    }
+  };
+  byId("compose").onsubmit = (event) => {
+    event.preventDefault();
+    const text = byId("question").value;
+    byId("prompt").textContent = text;
+    byId("answer").textContent = "Initial fragment.";
+    for (const id of ["prompt", "answer", "generating"]) byId(id).hidden = false;
+    if (text === "slow") return;
+    tick = setTimeout(() => {
+      byId("answer").innerHTML = 'Initial fragment. The complete conclusion <a href="https://evidence.example/case">[1]</a>';
+      byId("generating").hidden = true;
+      byId("completed").hidden = false;
+      byId("panel").hidden = false;
+    }, 280);
+  };
+</script>

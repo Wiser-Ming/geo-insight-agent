@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GEO Insight 研究工作台</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='workbench.css') }}">
+  <script src="{{ url_for('static', path='workbench.js') }}" type="module"></script>
+</head>
+<body data-project="{{ project }}" data-local-access="{{ 'yes' if local_access else 'no' }}">
+
+  <a class="skip-link" href="#main">跳转到工作区</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="workspace-sidebar">
+      <a class="brand" href="#workbench"><span class="brand-mark" aria-hidden="true"></span><span>GEO Insight Agent<small>生成式搜索研究</small></span></a>
+      <button id="sidebar-new" type="button" class="sidebar-new">＋ 新建研究</button>
+      <nav aria-label="工作台导航">
+        <a href="#workbench" data-nav="workbench" aria-current="page"><span class="nav-icon" aria-hidden="true">◈</span>智能工作台</a>
+        <a href="#analytics" data-nav="analytics"><span class="nav-icon" aria-hidden="true">▥</span>数据分析</a>
+        <a href="#sources" data-nav="sources"><span class="nav-icon" aria-hidden="true">◎</span>竞品与信源</a>
+        <a href="#strategy" data-nav="strategy"><span class="nav-icon" aria-hidden="true">▤</span>营销策略</a>
+        <a href="#content" data-nav="content"><span class="nav-icon" aria-hidden="true">▧</span>内容与官网</a>
+        <a href="#evidence" data-nav="evidence"><span class="nav-icon" aria-hidden="true">◇</span>证据中心</a>
+        <a href="#trace" data-nav="trace"><span class="nav-icon" aria-hidden="true">≋</span>执行轨迹</a>
+      </nav>
+      <div class="sidebar-history">
+        <h2>运行历史</h2>
+        <label class="visually-hidden" for="history-search">搜索历史研究</label>
+        <input id="history-search" type="search" placeholder="搜索研究记录" autocomplete="off">
+        <p id="history-empty">暂无采样运行</p>
+        <div id="recent-runs"></div>
+        <label class="visually-hidden" for="collection-existing">选择采样运行</label>
+        <select id="collection-existing"><option value="">查看全部采样运行</option></select>
+      </div>
+      <a class="settings-link" href="#settings" data-nav="settings"><span class="nav-icon" aria-hidden="true">⚙</span>本地设置</a>
+    </aside>
+    <main id="main" class="main" tabindex="-1">
+      <header class="topbar">
+        <div class="breadcrumb"><button id="home-history-toggle" type="button" aria-controls="workspace-sidebar"
+          aria-expanded="true" hidden>研究历史</button><strong id="page-label">智能工作台</strong></div>
+        <div class="topbar-status"><span class="connection-dot" aria-hidden="true"></span><span>本机工作区</span><span id="model-badge" hidden></span></div>
+      </header>
+    {% if not local_access %}
+    <section id="login">
+      <h2>登录本地工作台</h2>
+      <form id="login-form">
+        <label for="token">本地访问口令</label>
+        <input id="token" type="password" autocomplete="off" required>
+        <button type="submit">登录</button>
+      </form>
+    </section>
+    {% endif %}
+
+      <p id="status" class="global-status" role="status" aria-live="polite"></p>
+      <div id="workspace" class="workspace" hidden>
+        <div data-page="workbench" class="home-layout">
+          <div id="home-scroll" class="home-scroll" tabindex="0" aria-label="研究过程与答复">
+            <div class="home-reading">
+              <header class="home-heading">
+                <div><p id="home-source" class="home-source" hidden></p><h1 id="home-title">让每一次推荐，都有据可循。</h1></div>
+                <button type="button" id="home-new">新建研究</button>
+              </header>
+              <div id="home-journey">
+                <nav id="home-stages" class="home-stages" aria-label="研究阶段" hidden>
+                  <button id="home-stage-sampling" type="button" data-home-stage="home-sampling-section"><strong>采集</strong><span></span></button>
+                  <button id="home-stage-analysis" type="button" data-home-stage="home-analysis-section"><strong>分析</strong><span></span></button>
+                  <button id="home-stage-strategy" type="button" data-home-stage="home-strategy-section"><strong>执行策略</strong><span></span></button>
+                  <button id="home-stage-answer" type="button" data-home-stage="home-answer-section"><strong>研究答复</strong><span></span></button>
+                </nav>
+              <section id="home-sampling-section" class="panel run-overview" aria-labelledby="current-heading" tabindex="-1">
+                <div class="section-heading"><h2 id="current-heading">采集问题与回答</h2></div>
+                <div id="run-empty" class="empty"><p>从真实 AI 回答出发，研究品牌机会，形成有依据的营销行动。</p>
+                  <div class="suggestion-list"><button type="button" data-suggestion="成都离婚律师推荐">成都离婚律师推荐</button><button type="button" data-suggestion="杭州口腔诊所推荐">杭州口腔诊所推荐</button><button type="button" data-suggestion="北京企业财税服务推荐">北京企业财税服务推荐</button></div>
+                  <button type="button" id="home-example" hidden>查看成都案例</button></div>
+                <p id="collection-progress" class="run-progress" role="status"></p>
+                <section id="captcha-handoff" class="captcha-handoff" aria-labelledby="captcha-heading" hidden>
+                  <h3 id="captcha-heading">豆包需要人工验证</h3>
+                  <p id="captcha-instructions" role="status"></p>
+                  <form id="captcha-confirm-form">
+                    <label for="captcha-confirm-text">完成后输入「已验证」</label>
+                    <div class="actions">
+                      <input id="captcha-confirm-text" type="text" autocomplete="off" required maxlength="16" placeholder="已验证">
+                      <button id="captcha-confirm-button" type="submit">检查并继续采样</button>
+                    </div>
+                  </form>
+                  <button id="captcha-open-button" type="button" hidden>打开验证窗口</button>
+                </section>
+                <section id="collection-hold" class="collection-hold" aria-labelledby="collection-hold-heading" hidden>
+                  <h3 id="collection-hold-heading">采样暂停 · 提交待核对</h3>
+                  <p id="collection-hold-message" role="status"></p>
+                  <button type="button" data-collection-action="close-unbound">保留未决记录并继续</button>
+                </section>
+                <progress id="sample-meter" aria-label="已入库采样" max="1" value="0" hidden></progress>
+                <details id="home-sampling-details" hidden><summary>查看全部问题</summary>
+                  <ol id="collection-slots" class="slot-list"></ol>
+                </details>
+                <p id="home-active-question" class="muted"></p>
+                <div id="collection-controls" class="actions" hidden>
+                  <button type="button" data-collection-action="pause">暂停</button>
+                  <button type="button" data-collection-action="resume">恢复</button>
+                  <button type="button" data-collection-action="reconcile">核对未决会话</button>
+                  <button type="button" data-collection-action="finish-partial" hidden>用已入库样本继续研究</button>
+                  <button type="button" data-collection-action="retry-failed">重试可恢复槽位</button>
+                  <button type="button" data-collection-action="cancel">取消待采样</button>
+                </div>
+              </section>
+              <section id="home-analysis-section" class="panel home-stage-detail" aria-labelledby="home-analysis-heading" tabindex="-1" hidden>
+                <div class="section-heading"><h2 id="home-analysis-heading">分析发现</h2><button id="home-analysis-link" type="button" data-answer-section="answer-findings" hidden>查看结论</button></div>
+                <p id="home-analysis-summary"></p>
+              </section>
+              <section id="home-strategy-section" class="panel home-stage-detail" aria-labelledby="home-strategy-heading" tabindex="-1" hidden>
+                <div class="section-heading"><h2 id="home-strategy-heading">执行策略</h2><button id="home-strategy-link" type="button" data-answer-section="answer-actions" hidden>查看行动清单</button></div>
+                <p id="home-strategy-summary"></p>
+              </section>
+              <section id="home-answer-section" class="panel home-stage-detail" aria-labelledby="home-answer-heading" tabindex="-1" hidden>
+                <div class="section-heading"><h2 id="home-answer-heading">研究答复</h2><button id="home-answer-link" type="button" data-answer-section="home-answer" hidden>跳到答复</button></div>
+                <p id="home-answer-status"></p>
+              </section>
+              <section id="home-activity" class="panel home-stage-detail" aria-labelledby="home-activity-heading" hidden>
+                <div class="section-heading"><h2 id="home-activity-heading">研究过程</h2><button id="home-latest-button" type="button" hidden>查看最新进度</button></div>
+                <p id="home-latest-event"></p>
+                <p id="home-event-status" class="muted" role="status"></p>
+                <details id="home-activity-details"><summary>展开过程</summary>
+                  <ol id="home-activity-list" class="timeline"></ol>
+                  <a href="#trace">查看详细执行记录</a>
+                </details>
+              </section>
+              </div>
+              <section id="home-answer" class="home-answer" hidden aria-label="研究答复" tabindex="-1"></section>
+              <div id="home-target-area"></div>
+              <dialog id="home-proof" class="home-proof" aria-labelledby="home-proof-title">
+                <header><h2 id="home-proof-title">查看依据</h2><form method="dialog"><button>关闭</button></form></header>
+                <div id="home-proof-body" class="home-proof-body"></div>
+              </dialog>
+            <details id="home-run-details" class="run-inspector" hidden>
+              <summary>本次运行详情</summary>
+              <section class="panel inspector-panel"><h2>运行详情</h2>
+                <dl class="meta-list"><div><dt>状态</dt><dd id="inspector-state">待启动</dd></div><div><dt>模型</dt><dd id="inspector-model">—</dd></div><div><dt>本次入库</dt><dd id="inspector-count">—</dd></div><div><dt>Token</dt><dd id="inspector-tokens">—</dd></div><div><dt>耗时</dt><dd id="inspector-duration">—</dd></div></dl>
+                <dl id="inspector-intent" class="meta-list" hidden></dl>
+              </section>
+              <section class="panel inspector-panel"><h2>本次产物</h2>
+                <p id="inspector-empty" class="empty">研究完成后可查看报告和待审稿件。</p>
+                <div id="inspector-delivery" class="inspector-links" hidden></div>
+                <a href="#evidence">浏览证据 <span aria-hidden="true">→</span></a>
+              </section>
+              <section id="inspector-research" class="panel inspector-panel" hidden><h2>研究摘要</h2><ol id="research-summary"></ol></section>
+            </details>
+            </div>
+          </div>
+          <section id="home-composer" class="panel composer" aria-labelledby="composer-label">
+            <form id="collection-form">
+              <label id="composer-label" class="visually-hidden" for="collection-seed">你想研究什么？</label>
+              <textarea id="collection-seed" placeholder="输入你想研究的问题，例如：成都离婚律师推荐" maxlength="420" rows="2" required></textarea>
+              <div class="composer-footer">
+                <div class="composer-options">
+                  <label>采集平台<select id="collection-mode"><option value="browser_live">豆包消费者端</option><option value="fixture" hidden>本地模拟页面</option></select></label>
+                  <details id="home-sampling-settings">
+                    <summary role="button" id="home-sampling-toggle">采样设置 <span id="home-sampling-summary">5 题 × 2 轮</span></summary>
+                    <div id="home-sampling" class="home-sampling">
+                      <label>题数<input id="collection-questions" type="number" min="1" max="10" value="5" required></label>
+                      <label>轮次<input id="collection-rounds" type="number" min="1" max="6" value="2" required></label>
+                      <label>目标律所（可选）<input id="home-target-name" maxlength="200"></label>
+                      <label>官网网址（可选）<input id="home-target-website" type="url" maxlength="2048" placeholder="https://"></label>
+                    </div>
+                  </details>
+                </div>
+                <button type="submit" class="primary">开始研究 <span aria-hidden="true">↗</span></button>
+              </div>
+            </form>
+            <div id="home-usage" class="home-usage">
+              <span id="home-model">分析模型待核对</span>
+              <details id="home-usage-detail"><summary id="home-usage-summary">额度待核对</summary>
+                <p id="home-usage-breakdown"></p>
+              </details>
+            </div>
+            <p id="collection-capability" class="source-note" role="status"></p>
+          </section>
+        </div>
+        <div data-page="analytics" hidden class="page-content">
+          <header class="page-heading"><h1>数据分析</h1><p>查看所选快照的样本、指标分母和轮次一致性。</p></header>
+          <section class="panel metrics-overview">
+            <label for="snapshot">统计快照</label><select id="snapshot"></select>
+            <dl id="counts" class="metric-grid"></dl>
+            <a id="download" download="geo-report.json" hidden>导出统计及证据索引</a>
+          </section>
+          <section id="analysis" class="panel" hidden>
+            <div class="section-heading"><h2>组成观测</h2><a id="analysis-download" download="geo-analysis.json">下载分析明细</a></div>
+            <p id="analysis-scope" class="muted"></p>
+            <div id="observation-table" class="table-scroll"></div>
+            <h2 class="subheading">轮次一致性</h2><div id="similarity-table" class="table-scroll"></div>
+          </section>
+        </div>
+        <div data-page="sources" hidden class="page-content">
+          <header class="page-heading"><h1>竞品与信源</h1><p>分开查看品牌表现、参考面板与答内引用。</p></header>
+          <section class="panel"><h2>品牌与竞品</h2><div id="brand-chart" class="brand-chart"></div><div id="brand-table" class="table-scroll"></div></section>
+          <section class="panel"><h2>引用信源</h2><div id="source-table" class="table-scroll"></div></section>
+          <section class="panel"><h2>发布渠道</h2><p id="channel-empty" class="empty">选择有交付结果的运行后查看候选发布渠道。</p><ul id="collection-channels" class="result-list"></ul></section>
+        <span id="target-panel-location" hidden></span>
+        <section id="collection-target" tabindex="-1" hidden>
+          <h3>目标品牌与官网</h3>
+          <p id="collection-target-status" role="status"></p>
+          <button type="button" id="collection-target-retry" hidden>重试缺页补证</button>
+          <ul id="collection-target-candidates"></ul>
+          <form id="collection-target-form">
+            <label for="target-name">品牌名称</label>
+            <input id="target-name" maxlength="200" required>
+            <label for="target-website">官网 URL（https）</label>
+            <input id="target-website" type="url" maxlength="2048" placeholder="https://" required>
+            <label for="target-supporting">补充页面（每行一个，可选）</label>
+            <textarea id="target-supporting" rows="2"></textarea>
+            <button type="submit">确认目标并继续交付</button>
+          </form>
+        </section>
+
+        </div>
+        <div data-page="strategy" hidden class="page-content">
+          <header class="page-heading"><h1>营销策略</h1><p>查看任务依据、执行步骤、条件和验收产物。</p></header>
+          <section id="strategy-empty" class="panel empty">策略将在本次运行保存研究结果后显示。</section>
+      <section id="collection-delivery" hidden>
+        <div class="panel-heading">
+          <h2>本次任务与导出</h2>
+          <label id="collection-report-version-label" hidden>下载版本
+            <select id="collection-report-version"></select>
+          </label>
+          <a id="collection-report" download="geo-delivery.json" hidden>下载业务报告</a>
+          <a id="collection-report-export" hidden>导出证据包</a>
+          <button type="button" id="collection-delivery-refresh" hidden>刷新渠道证据</button>
+        </div>
+        <p id="collection-delivery-status" role="status"></p>
+        <ul id="collection-artifacts"></ul>
+        <ul id="collection-strategies"></ul>
+      </section>
+
+        </div>
+        <div data-page="content" hidden class="page-content">
+          <header class="page-heading"><h1>内容与官网</h1><p>预览完整文章和官网改稿，查看主张证据及审核状态。</p></header>
+          <section id="current-documents" class="panel"><h2>本次待审稿件</h2><p id="content-empty" class="empty">当前运行暂无稿件。</p><div id="document-list"></div></section>
+          <section class="panel">
+            <h2>项目稿件</h2>
+        <ul id="artifact-list"></ul>
+        <iframe id="artifact-preview" title="隔离审稿预览" sandbox hidden></iframe>
+        <form id="review-form" hidden>
+          <h3>专业审核</h3>
+          <div id="review-facts"></div>
+          <label for="review-reason">审核意见</label>
+          <textarea id="review-reason" rows="2" required></textarea>
+          <label class="review-check"><input id="review-attestation" type="checkbox">已通读当前版本，并核对其中影响判断的全部事实</label>
+          <button type="submit" value="approve">批准该草稿版本</button>
+          <button type="submit" value="changes_requested">退回修改</button>
+        </form>
+
+          </section>
+        </div>
+        <div data-page="evidence" hidden class="page-content">
+          <header class="page-heading"><h1>证据中心</h1><p>查看原始回答、引用及其关联策略和稿件。</p></header>
+          <section class="panel"><h2 id="observation-heading">本次观测</h2><ul id="current-observations" class="result-list"><li class="empty">选择一个采样运行查看证据。</li></ul></section>
+      <section id="lineage" hidden>
+        <h2>证据追溯</h2>
+        <div id="lineage-refs"></div>
+        <p id="raw-metadata"></p>
+        <pre id="raw-answer" hidden></pre>
+      </section>
+
+        </div>
+        <div data-page="trace" hidden class="page-content">
+          <header class="page-heading"><h1>执行轨迹</h1><p>查看已记录的采样、模型调用、工具选择和证据缺口。</p></header>
+          <section class="panel"><h2>运行事件</h2><p id="run-status" class="muted">选择一条运行查看事件。</p><ol id="timeline" class="timeline" aria-live="polite"></ol></section>
+        </div>
+        <div data-page="settings" hidden class="page-content">
+          <header class="page-heading"><h1>本地设置</h1><p>检查本机运行条件，或用已保存的证据发起补充研究。</p></header>
+          <section class="panel"><h2>运行条件</h2><p id="settings-capability"></p><button id="capability-refresh" type="button">重新检查</button>
+            {% if case_disclaimer %}<p class="muted">{{ case_disclaimer }}</p>{% endif %}
+          </section>
+          <section class="panel"><h2>已有快照补充研究</h2>
+          <form id="research-form">
+            <label for="research-text">任务描述</label>
+            <textarea id="research-text" placeholder="例如：诊断追问：本地有哪份诊断？" rows="2" required></textarea>
+            <label for="run">运行 ID（继续研究时选择）</label>
+            <select id="run"><option value="">选择运行</option></select>
+            <label for="supplement">补证引用（格式 kind:id:revision）</label>
+            <input id="supplement" type="text" autocomplete="off">
+            <button type="submit">预览任务</button>
+          </form>
+          <div id="intent" hidden>
+            <p id="intent-text"></p>
+            <button id="confirm" type="button">确认任务</button>
+          </div>
+          <pre id="output" hidden></pre>
+
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+# 仅用于扫描件（图片型 PDF）的 OCR 重建配置
+# 用法：
+#   $env:HAIKU_RAG_CONFIG_PATH = "knowledge_base\configs\kb_ocr.yaml"
+#   .\knowledge_base\kb.cmd build --only C01 C06 --force
+# 注意：OCR 会显著增加构建时间；普通文本 PDF 不要使用本配置。
+embeddings:
+  model:
+    provider: sentence-transformers
+    name: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+    vector_dim: 384
+  batch_size: 16
+
+search:
+  limit: 8
+  max_context_chars: 6000
+  fts_language: English
+
+processing:
+  chunk_size: 384
+  split_pages: 6
+  chunker_type: hybrid
+  chunking_merge_peers: true
+  extract_pdf_attachments: false
+  pictures: none
+  conversion_options:
+    do_ocr: true
+    force_ocr: false
+    ocr_engine: rapidocr
+    # rapidocr 使用 ISO 语言码；中文为 zh（ch_sim 不被识别）
+    ocr_lang: ["zh"]
+    do_table_structure: false
+    fetch_remote_images: false
+
+qa:
+  model:
+    provider: ollama
+    name: qwen3.8

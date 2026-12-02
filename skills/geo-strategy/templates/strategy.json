@@ -1,0 +1,17 @@
+{
+  "strategy_id": null,
+  "title": null,
+  "diagnosis_id": null,
+  "business_evidence_ids": [],
+  "geo_method_ids": [],
+  "method_evidence_ids": [],
+  "applicability_explanation": null,
+  "execution_target": null,
+  "execution_steps": [],
+  "responsible_role": null,
+  "prerequisites": [],
+  "deliverables": [],
+  "priority": null,
+  "acceptance_criteria": [],
+  "risks": []
+}
